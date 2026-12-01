@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Театр социопата · Алексей Швалев</title>
+<meta name="description" content="Страница книги Алексея Швалева: форматы и цены, о книге, первые страницы, мораль, другие книги трилогии.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Commissioner:wght@400;500;600&family=PT+Serif:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/site.css">
+<script src="shared/books.js"></script>
+<script src="shared/shop.js"></script>
+<script src="shared/drip-cap.js"></script>
+<script src="shared/reading.js"></script>
+<script src="shared/site.js"></script>
+<script src="shared/excerpt.js"></script>
+<style>
+/* ---------- Книга: обложка и форматы ---------- */
+.bhero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,2.4vw,32px) clamp(32px,6vw,110px);align-items:start;max-width:1440px;margin:0 auto;padding:clamp(8px,1vw,16px) var(--m) clamp(80px,9vw,130px)}
+.bhero .cv{max-width:440px;box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.allbooks{grid-column:1/-1;justify-self:start;display:inline-flex;gap:10px;color:var(--smoke);font-size:16px;transition:color .2s,gap .25s}
+.allbooks:hover{color:#fff;gap:14px}
+/* акт, название и вопрос: отступы от видимых букв, название ровно посередине */
+.bstack{display:flex;flex-direction:column;gap:clamp(20px,2.4vw,34px)}
+.bstack .credit{font-size:clamp(17px,1.4vw,20px);line-height:1.3;color:#C9C7C2}
+.bhero h1{font:800 clamp(52px,6.6vw,108px)/.95 var(--serif);letter-spacing:-.015em;margin-bottom:.12em}
+.bhero h1.secret{color:#B5B2AB}
+.bstack .tag{font-size:clamp(19px,1.6vw,22px);line-height:1.35;max-width:30ch}
+.bstack .credit,.bhero h1,.bstack .tag{text-box:trim-both cap alphabetic}
+.bhero .blurb{margin-top:clamp(26px,3vw,36px);max-width:46ch;color:#D8D6D1}
+.badge{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:16px;color:#C9C7C2}
+.badge::before{content:"";width:8px;height:8px;background:var(--red-on-dark)}
+.badge.out::before{background:#F7F6F3}
+
+.fmts{margin-top:clamp(32px,3.6vw,48px);max-width:640px}
+.fmts h2{font:700 clamp(24px,2vw,30px)/1.15 var(--serif);letter-spacing:0}
+.fmt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.fmts h2 + .fmt{margin-top:16px;border-top:1px solid var(--line)}
+.fmt b{display:block;font-weight:500;font-size:19px}
+.fmt span{font-size:15px;color:var(--smoke)}
+.fmt .price{font:800 clamp(24px,2vw,30px)/1 var(--serif);text-align:right;font-variant-numeric:lining-nums}
+.fmt .price.soon{font:500 16px/1.3 var(--sans);color:var(--smoke)}
+.fmt .acts{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+.fmt .acts:empty{display:none}
+.fmt .acts .btn{min-height:46px;padding:0 20px;font-size:16px}
+.fmt .store{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;font:500 15px/1 var(--sans);background:#1C1C1B;transition:background .2s}
+.fmt .store:hover{background:#2A2A29}
+.wait{margin-top:28px}
+.wait p{max-width:44ch;color:#C9C7C2;margin-bottom:16px}
+.wait .join input{box-shadow:none}
+
+/* ---------- О книге ---------- */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,110px);align-items:start;margin-top:clamp(40px,5vw,64px)}
+.about .lead{font:600 clamp(24px,2.3vw,34px)/1.3 var(--serif);max-width:28ch}
+.about .txt p{font-size:19px;line-height:1.65;max-width:48ch;color:#E4E2DD}
+.about .txt p+p{margin-top:18px}
+.about ol{list-style:none;margin-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
+.about li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:20px 0;border-bottom:1px solid var(--line);font-size:19px}
+.about li b{font:800 22px/1.2 var(--serif);color:var(--red-on-dark)}
+.facts{display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,56px);margin-top:36px}
+.facts b{display:block;font-weight:500}
+.facts span{color:var(--smoke);font-size:16px}
+
+/* ---------- Первые страницы: книжный текст (из сайта 1) ---------- */
+.bk p{font:400 clamp(17px,1.25vw,19px)/1.65 var(--book);hyphens:auto}
+.bk p+p{margin-top:.9em}
+.bk .dc{float:left;color:var(--red);width:auto;margin:6px 14px 2px 0;overflow:visible}
+.bk .chapter{font:600 17px/1.3 var(--sans);color:var(--red)}
+.bk .ch-title{font:800 clamp(30px,2.8vw,42px)/1.05 var(--serif);margin-top:12px}
+.bk .ch-sub{font:600 18px/1.3 var(--serif);margin-top:10px;color:#5F5D59}
+/* разворот с листанием */
+.spread{--ph:560px;position:relative;display:grid;grid-template-columns:1fr 1fr;max-width:1180px;margin:clamp(40px,5vw,64px) auto 0;perspective:2400px}
+.spread::before{content:"";position:absolute;inset:0;background:var(--paper);box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:80px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(0,0,0,.10) 45%,rgba(0,0,0,.18) 50%,rgba(0,0,0,.10) 55%,transparent);pointer-events:none;z-index:3}
+.page{position:relative;height:var(--ph);background:var(--paper);color:#1A1918;padding:clamp(28px,4vw,60px) clamp(24px,4vw,60px) clamp(24px,3vw,36px);display:flex;flex-direction:column;overflow:hidden}
+.page .run{font:500 14px/1 var(--sans);color:#6B675F;margin-bottom:28px}
+.page .bk{flex:1;display:flex;flex-direction:column}
+.page .num{padding-top:20px;font:500 14px/1 var(--sans);color:#6B675F}
+.page.r .run,.page.r .num{text-align:right}
+.leaf{position:absolute;top:0;width:50%;height:var(--ph);transform-style:preserve-3d;z-index:4;transition:transform .9s cubic-bezier(.45,.05,.25,1)}
+.leaf.fwd{left:50%;transform-origin:left center}
+.leaf.back{left:0;transform-origin:right center}
+.leaf .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.leaf .face .page{height:100%}
+.leaf .face.b{transform:rotateY(180deg)}
+.leaf .face::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .9s;background:linear-gradient(90deg,rgba(0,0,0,.22),transparent 40%)}
+.leaf.go .face::after{opacity:1}
+.leaf.fwd.go{transform:rotateY(-180deg)}
+.leaf.back.go{transform:rotateY(180deg)}
+.ctrl{display:flex;justify-content:center;align-items:center;gap:20px;margin-top:28px}
+.ctrl button{min-height:50px;padding:0 22px;box-shadow:inset 0 0 0 1.5px var(--white);font-weight:500;transition:background .2s,color .2s}
+.ctrl button:hover:not([disabled]){background:var(--white);color:var(--black)}
+.ctrl button[disabled]{opacity:.3;cursor:default}
+.ctrl span{color:var(--smoke);font-size:16px;min-width:60px;text-align:center}
+.end{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.end .chapter{margin-bottom:10px}
+.end .ch-title{margin-top:0}
+.end ul{list-style:none;margin:22px 0 0;display:grid;gap:8px;font:600 18px/1.35 var(--serif)}
+.end .line{width:56px;height:2px;background:var(--red);margin:26px auto}
+.end .info{font:400 16px/1.5 var(--sans);color:#5F5D59;max-width:30ch}
+.end .info b{display:block;color:#1A1918;font-weight:500;font-size:17px}
+.end .btn{margin-top:22px;background:var(--black);color:var(--white)}
+.end .btn:hover{background:#2A2A29}
+/* страница с голосом автора */
+.b24{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,90px);align-items:start;margin-top:clamp(40px,5vw,64px)}
+.voice{background:#151514;padding:clamp(24px,3vw,40px);position:sticky;top:24px}
+.voice .who{display:flex;gap:16px;align-items:center}
+.voice .ph{width:64px;height:64px;flex:none;background:url(img/a-c03.jpg) 40% 25%/cover;filter:grayscale(1)}
+.voice .who b{display:block;font:700 20px/1.2 var(--serif)}
+.voice .who span{font-size:15px;color:var(--smoke)}
+.play-row{display:flex;align-items:center;gap:16px;margin-top:28px}
+.play{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--red);flex:none;transition:transform .2s}
+.play:active{transform:scale(.94)}
+.play svg{width:22px;height:22px;fill:#fff}
+.seek{flex:1;height:22px;display:flex;align-items:center;cursor:pointer}
+.seek i{display:block;width:100%;height:3px;background:#333;position:relative}
+.seek i b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red-on-dark)}
+.time{font-size:14px;color:var(--smoke);margin-top:8px;display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+.voice .note{margin-top:22px;font-size:15px;color:var(--smoke)}
+.vpage{background:var(--paper);color:#1A1918;padding:clamp(28px,4vw,56px)}
+.vpage .hd{font:600 18px/1.35 var(--serif);color:#5F5D59}
+.vpage .hd:first-child{font:800 clamp(30px,2.8vw,42px)/1.05 var(--serif);color:#1A1918}
+.vpage .hd + p:not(.hd){margin-top:22px}
+.vpage .w{cursor:pointer;transition:color .25s,background .25s;border-radius:2px}
+.vpage.playing .w{color:#A7A196}
+.vpage.playing .w.on{color:#1A1918}
+.vpage .w.now{color:#fff !important;background:var(--red);box-shadow:0 0 0 2px var(--red)}
+.vpage .w.now:has(.dc){background:none;box-shadow:none}
+/* отрывок других книг: один лист */
+.sheet{max-width:760px;margin:clamp(40px,5vw,64px) auto 0;background:var(--paper);color:#1A1918;padding:clamp(28px,4vw,60px)}
+.sheet .chapter{margin-bottom:22px}
+
+.others-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.others .posters{grid-template-columns:repeat(2,minmax(0,300px))}
+
+@media (max-width:980px){
+  .bhero{grid-template-columns:1fr}
+  .bhero .cv{max-width:300px}
+  .about,.b24{grid-template-columns:1fr}
+  .voice{position:static}
+  .spread{grid-template-columns:1fr;perspective:none}
+  .spread::after{display:none}
+  .page{height:auto}
+  .page.r{border-top:1px solid #DCD6CB}
+  .leaf{display:none}
+}
+@media (max-width:520px){
+  .bhero .cv{max-width:240px}
+  .others .posters{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .others .poster h3{font-size:22px}
+  .ctrl{gap:10px}.ctrl button{padding:0 14px;font-size:16px}.ctrl span{min-width:40px}
+}
+@media (prefers-reduced-motion:reduce){.leaf{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="word" href="index.html">Алексей Швалев</a>
+  <nav aria-label="Разделы"><a href="index.html#books" aria-current="page">Книги</a><a href="index.html#about">Об авторе</a><a href="#letter">Письмо</a></nav>
+  <a class="btn line" href="#letter">Узнать о новых книгах</a>
+</header>
+
+<main id="main"></main>
+<footer><span>Алексей Швалев · Психологические триллеры</span><span>Трилогия в трёх актах</span></footer>
+
+<script>
+const S=SHOP, b=S.book(S.param('id')||1), all=S.books(), esc=S.esc, buyable=S.canBuy(b);
+document.title=S.name(b)+' · Алексей Швалев';
+const N=['','Формат','Одна книга, два формата','Одна книга, три формата'];
+
+/* ---------- обложка, название, форматы ---------- */
+const fmts=(b.formats||[]).map((f,i)=>`<div class="fmt">
+    <div><b>${esc(f.kind)}</b><span>${esc(f.note||'')}</span></div>
+    <div class="price${f.price!=null?'':' soon'}">${f.price!=null?S.price(f.price):'Скоро'}</div>
+    <div class="acts">${f.site&&f.price!=null?`<a class="btn" href="#" data-buy="${b.id}" data-f="${i}">${b.status==='preorder'?'Предзаказ':'Купить'}</a>`:''}${f.ozon?`<a class="store" href="${esc(f.ozon)}" target="_blank" rel="noopener">Ozon</a>`:''}${f.wb?`<a class="store" href="${esc(f.wb)}" target="_blank" rel="noopener">Wildberries</a>`:''}</div>
+  </div>`).join('');
+const waitText = b.status==='writing'
+  ? 'Книга ещё пишется. Оставьте телефон или Telegram, и автор напишет, когда поднимется занавес.'
+  : 'Ссылки на Ozon и Wildberries появятся в день выхода. Оставьте телефон или Telegram, и автор напишет первым.';
+const wait = buyable ? '' : `<div class="wait" id="letter"><p>${waitText}</p><form class="join" data-notify><input type="text" required placeholder="Телефон или Telegram" aria-label="Телефон или Telegram"><button class="btn" type="submit">Сообщить мне</button></form></div>`;
+let html=`<section class="bhero" aria-label="Книга">
+  <a class="allbooks" href="index.html#books">← Все книги</a>
+  <div>${SITE.cv(b)}</div>
+  <div>
+    <div class="bstack">
+      <p class="credit">${b.act} трилогии · ${esc(b.genre).toLowerCase()}</p>
+      <h1 class="${b.title?'':'secret'}">${esc(b.title||'Занавес закрыт')}</h1>
+      <p class="tag">${esc(b.tagline)}</p>
+    </div>
+    ${b.about?'':`<p class="blurb">${esc(b.blurb)}</p>`}
+    <p class="badge ${b.status}">${b.statusText}</p>
+    ${fmts?`<div class="fmts" id="formats"><h2>${N[b.formats.length]}</h2>${fmts}</div>`:''}
+    ${wait}
+  </div>
+</section>`;
+
+/* ---------- о книге ---------- */
+if(b.about){
+  html+=`<section class="band" id="about-book" style="padding-top:0"><div class="in-w">
+    <h2 class="rise">О книге</h2>
+    <div class="about">
+      <p class="lead rise">${esc(b.blurb)}</p>
+      <div class="txt rise">${b.about.map(p=>`<p>${esc(p)}</p>`).join('')}
+        ${b.inside?`<ol>${b.inside.map((x,i)=>`<li><b>${String(i+1).padStart(2,'0')}</b>${esc(x)}</li>`).join('')}</ol>`:''}
+        ${b.facts?`<div class="facts">${b.facts.map(([k,v])=>`<div><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('')}</div>`:''}
+      </div>
+    </div></div></section>`;
+}
+
+/* ---------- первые страницы: у первой книги разворот или голос автора, у других один лист ---------- */
+if(b.id===1){
+  html+=`<section class="band deep" id="excerpt" data-pick="excerpt" data-pick-label="Первые страницы" data-pick-options="2.1:Разворот,2.4:С голосом автора">
+    <div class="in-w" data-v="2.1">
+      <h2 class="rise">Первые страницы</h2>
+      <div class="spread rise" id="spread"><div class="page l" id="pl"></div><div class="page r" id="pr"></div></div>
+      <div class="ctrl"><button type="button" id="prev">Назад</button><span id="pg">1 / 2</span><button type="button" id="next">Перелистнуть</button></div>
+    </div>
+    <div class="in-w" data-v="2.4" hidden>
+      <h2 class="rise">Первые страницы</h2>
+      <div class="b24">
+        <div class="voice rise">
+          <div class="who"><div class="ph" role="img" aria-label="Алексей Швалев"></div><div><b>Читает автор</b><span>Алексей Швалев</span></div></div>
+          <div class="play-row">
+            <button class="play" type="button" id="play" aria-label="Слушать"><svg viewBox="0 0 24 24" id="ico"><path d="M7 4.5v15l13-7.5z"/></svg></button>
+            <div class="seek" id="seek" role="slider" tabindex="0" aria-label="Перемотка" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i><b id="bar"></b></i></div>
+          </div>
+          <div class="time"><span id="tNow">0:00</span><span id="tAll">1:02</span></div>
+          <p class="note">Слово, которое читает автор, подсвечивается. Нажмите на любое слово, чтобы послушать с этого места.</p>
+          <audio id="voice" src="audio/pervaya-stranica.mp3" preload="metadata"></audio>
+        </div>
+        <div class="vpage bk rise" id="vpage"></div>
+      </div>
+    </div>
+  </section>`;
+}else if(b.excerpt){
+  html+=`<section class="band deep" id="excerpt"><div class="in-w">
+    <h2 class="rise">Первые страницы</h2>
+    <div class="sheet bk rise">${b.excerptFrom?`<p class="chapter">${esc(b.excerptFrom)}</p>`:''}${b.excerpt.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
+  </div></section>`;
+}
+
+/* ---------- мораль ---------- */
+if(b.moral){
+  html+=`<section class="band red" id="moral"><div class="in-w moral">
+    <h2 class="rise">Мораль</h2>
+    <div class="rise"><blockquote>«${esc(b.moral)}»</blockquote><p>Такой вывод стоит в конце каждой главы. Без воды, только суть, от которой нельзя сбежать.</p></div>
+  </div></section>`;
+}
+
+/* ---------- другие книги трилогии ---------- */
+const others=all.filter(x=>x.id!==b.id);
+html+=`<section class="band others" id="others"><div class="in-w">
+  <div class="others-head"><h2 class="rise">Другие книги трилогии</h2><a class="arrow rise" href="index.html#books">Вся трилогия →</a></div>
+  <div class="posters">${others.map(x=>{
+    const meta = S.canBuy(x) ? `<b>${S.from(x)}</b>` : `<span class="mute">${x.statusText}</span>`;
+    return `<article class="poster rise">${SITE.cv(x)}<p class="act">${x.act}</p><h3 class="${x.title?'':'secret'}"><a href="${SITE.href(x)}">${esc(x.title||'Занавес закрыт')}</a></h3><div class="meta">${meta}<span class="arrow">${x.status==='writing'?'Что известно →':'Открыть →'}</span></div></article>`;
+  }).join('')}</div>
+</div></section>`;
+
+/* ---------- письмо о новой книге (если книгу уже можно купить; иначе форма стоит рядом с форматами) ---------- */
+if(buyable){
+  html+=`<section class="band light" id="letter" data-pick="letter" data-pick-label="Подписка" data-pick-options="1:Письмо,2:Антракт" data-pick-class="1:light,2:red">
+    <div class="in-w notify">
+      <div class="rise">
+        <h2 data-v="1">Письмо о новой книге</h2><h2 data-v="2" hidden>Антракт</h2>
+        <p data-v="1">Оставьте телефон или Telegram. Автор напишет один раз в день выхода каждой книги и аудиоверсии. Ничего лишнего.</p>
+        <p data-v="2" hidden>Пока занавес закрыт, оставьте телефон или Telegram. Автор напишет перед каждой премьерой: выход книги, аудиоверсии и следующих актов.</p>
+      </div>
+      <form class="join rise" data-notify><input type="text" required placeholder="Телефон или Telegram" aria-label="Телефон или Telegram"><button class="btn" type="submit">Сообщить мне</button></form>
+    </div>
+  </section>`;
+}
+document.getElementById('main').innerHTML=html;
+
+let refit=null;
+SITE.onPick('excerpt',()=>refit&&requestAnimationFrame(refit));
+SITE.mountPicks(); S.bindBuy(); S.forms(); S.reveal(); S.mountSwitch();
+/* переход по ссылке #excerpt с главной: страница строится скриптом, поэтому прокручиваем сами,
+   когда разворот уже получил свою высоту */
+const jump=()=>{ if(!location.hash) return; const t=document.querySelector(location.hash); if(t) requestAnimationFrame(()=>t.scrollIntoView({behavior:'instant'})); };
+if(b.id===1) mountExcerpt(b).then(f=>{ refit=f; jump(); }); else jump();
+</script>
+</body>
+</html>

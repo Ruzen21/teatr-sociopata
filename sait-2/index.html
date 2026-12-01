@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Алексей Швалев · психологические триллеры</title>
+<meta name="description" content="Алексей Швалев, автор трилогии психологических триллеров. «Театр социопата», первая книга трилогии: о книге, первые страницы, форматы.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Commissioner:wght@400;500;600&family=PT+Serif:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/site.css">
+<script src="shared/books.js"></script>
+<script src="shared/shop.js"></script>
+<script src="shared/drip-cap.js"></script>
+<script src="shared/site.js"></script>
+<style>
+/* ---------- Первый экран: автор ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,72px);align-items:center;min-height:calc(100vh - 92px);padding:24px var(--m) 72px;max-width:1568px;margin:0 auto}
+/* Подпись, имя и цитата: отступы считаются от видимых букв (text-box), чтобы имя стояло ровно посередине */
+.stack{display:flex;flex-direction:column;gap:clamp(22px,2.8vw,40px)}
+.credit{font-size:clamp(18px,1.6vw,22px);line-height:1.3;color:#C9C7C2}
+.hero h1{font:800 clamp(60px,9vw,148px)/.92 var(--serif);letter-spacing:-.02em}
+.quote{font:600 clamp(21px,1.9vw,28px)/1.35 var(--serif);max-width:34ch}
+.credit,.hero h1,.quote{text-box:trim-both cap alphabetic}
+/* хвост «р» у подписи и крышка «й» над именем съедают верхний отступ: возвращаем его, замер по видимым буквам */
+.credit{margin-bottom:.2em}.hero h1{margin-top:.06em}
+.src{margin-top:16px;font-size:16px;color:var(--smoke)}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:clamp(30px,3.4vw,48px)}
+.hero .side{position:relative;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:440px}
+/* вариант 1: огромная «Я» с подтёками */
+.emblem{color:var(--red);width:100%;display:flex;justify-content:center}
+.emblem .dc{height:min(72vh,620px);width:auto;max-width:100%;overflow:visible}
+/* варианты 2 и 3: фото */
+.portrait{position:absolute;inset:0;margin:0;background:var(--photo) var(--pos)/cover;filter:grayscale(1) contrast(1.1)}
+.portrait figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px;font-size:16px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.hero .pick{top:auto;bottom:16px;right:16px}
+.seq{opacity:0;transform:translateY(14px);animation:seq .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes seq{to{opacity:1;transform:none}}
+
+/* ---------- Книги ---------- */
+.lead-note{margin-top:22px;max-width:52ch;color:var(--smoke);font-size:19px}
+
+/* ---------- Об авторе ---------- */
+.author{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,110px);align-items:start}
+.author .ph{aspect-ratio:4/5;background:url(img/a-c03.jpg) 40% 25%/cover;filter:grayscale(1)}
+.author h2{margin-bottom:clamp(26px,3vw,40px)}
+.author blockquote{font:600 clamp(24px,2.3vw,34px)/1.3 var(--serif);max-width:28ch}
+.author p{margin-top:24px;max-width:46ch;font-size:19px}
+.nums{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(28px,5vw,80px);margin-top:48px}
+.nums b{display:block;font:800 clamp(52px,5.6vw,84px)/.9 var(--serif);color:var(--red)}
+.nums span{font-size:15px;color:#5F5D59}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:auto;padding-top:8px}
+  .hero .side{order:-1;min-height:0}
+  .hero .side[data-kind="photo"]{aspect-ratio:4/3}
+  .emblem{justify-content:flex-start}
+  .emblem .dc{height:clamp(150px,34vw,260px)}
+  .hero .pick{position:relative;bottom:auto;right:auto;order:-2;margin:0}
+  .author{grid-template-columns:1fr}
+  .author .ph{max-width:420px}
+}
+@media (max-width:520px){
+  .nums{grid-template-columns:repeat(3,1fr);gap:16px}
+}
+@media (prefers-reduced-motion:reduce){.seq{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="word" href="index.html">Алексей Швалев</a>
+  <nav aria-label="Разделы"><a href="#books">Книги</a><a href="#about">Об авторе</a><a href="#letter">Письмо</a></nav>
+  <a class="btn line" href="#letter">Узнать о новых книгах</a>
+</header>
+
+<main>
+  <section class="hero" aria-label="Алексей Швалев" data-pick="hero" data-pick-label="Первый экран" data-pick-options="1:Буква Я,2:Фото 12,3:Фото 14">
+    <div>
+      <div class="stack">
+        <p class="credit seq" style="animation-delay:.15s">Писатель. Психологические триллеры</p>
+        <h1 class="seq" style="animation-delay:.5s">Алексей Швалев</h1>
+        <p class="quote seq" style="animation-delay:.9s">«Я не знаю, чего я хочу. Но я знаю абсолютно точно, чего я не хочу: я не хочу, чтобы мне указывали, чего мне хотеть».</p>
+      </div>
+      <p class="src seq" style="animation-delay:1.1s">Первые строки книги «Театр социопата»</p>
+      <div class="acts seq" style="animation-delay:1.4s"><a class="btn" href="kniga.html?id=1#excerpt">Читать первую страницу</a><a class="btn line" href="#books">Все книги</a></div>
+    </div>
+    <div class="side seq" style="animation-delay:.3s" id="heroSide">
+      <div class="emblem" data-v="1" id="emblem"></div>
+      <figure class="portrait" data-v="2" style="--photo:url(img/foto-12.jpg);--pos:42% 30%" role="img" aria-label="Алексей Швалев"><figcaption>Автор и главный герой своих книг</figcaption></figure>
+      <figure class="portrait" data-v="3" style="--photo:url(img/foto-14.jpg);--pos:50% 32%" role="img" aria-label="Алексей Швалев" hidden><figcaption>Автор и главный герой своих книг</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="band" id="books" data-pick="books" data-pick-label="Книги" data-pick-options="1:Список,2:Афиши">
+    <div class="in-w">
+      <h2 class="rise">Трилогия в трёх актах</h2>
+      <p class="lead-note rise" id="booksNote"></p>
+      <div class="films" data-v="1" id="films"></div>
+      <div class="posters" data-v="2" id="posters" hidden></div>
+    </div>
+  </section>
+
+  <section class="band light" id="about">
+    <div class="in-w author">
+      <div class="ph rise" role="img" aria-label="Алексей Швалев у моря"></div>
+      <div class="rise">
+        <h2>Об авторе</h2>
+        <blockquote>«Сегодня мне уже за пятьдесят. За спиной полвека чужих, навязанных правил, которые я ломал с хрустом».</blockquote>
+        <p>Больше пятнадцати лет Алексей Швалев среди людей, которые ищут себя. Свои истории он рассматривает через конфликт: только когда слетают маски, видно настоящее лицо человека.</p>
+        <p>Материал для первой книги собирал всю жизнь, писал её два года. «Театр социопата» открывает трилогию.</p>
+        <div class="nums"><div><b>50+</b><span>лет жизни в книгах</span></div><div><b>15</b><span>лет в поиске</span></div><div><b>3</b><span>книги в трилогии</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band light" id="letter" data-pick="letter" data-pick-label="Подписка" data-pick-options="1:Письмо,2:Антракт" data-pick-class="1:light,2:red">
+    <div class="in-w notify">
+      <div class="rise">
+        <h2 data-v="1">Письмо о новой книге</h2><h2 data-v="2" hidden>Антракт</h2>
+        <p data-v="1">Оставьте телефон или Telegram. Автор напишет один раз в день выхода каждой книги и аудиоверсии. Ничего лишнего.</p>
+        <p data-v="2" hidden>Пока занавес закрыт, оставьте телефон или Telegram. Автор напишет перед каждой премьерой: выход книги, аудиоверсии и следующих актов.</p>
+      </div>
+      <form class="join rise" data-notify><input type="text" required placeholder="Телефон или Telegram" aria-label="Телефон или Telegram"><button class="btn" type="submit">Сообщить мне</button></form>
+    </div>
+  </section>
+</main>
+<footer><span>Алексей Швалев · Психологические триллеры</span><span>Трилогия в трёх актах</span></footer>
+
+<script>
+const S=SHOP, books=S.books();
+
+/* ---------- книги ---------- */
+const outN=books.filter(b=>S.canBuy(b)).length;
+document.getElementById('booksNote').textContent = outN
+  ? 'Нажмите на книгу, чтобы прочитать первые страницы и выбрать формат: бумажная книга или аудиокнига.'
+  : 'Первая книга готовится к печати, следом выйдет аудиокнига. Вторая и третья пишутся: занавес поднимется после премьеры первой.';
+document.getElementById('films').innerHTML=SITE.films(books);
+document.getElementById('posters').innerHTML=books.map(b=>{
+  const meta = S.canBuy(b)
+    ? `<b>${S.from(b)}</b><a class="btn" href="#" data-buy="${b.id}">${b.status==='preorder'?'Предзаказ':'Купить'}</a>`
+    : `<span class="mute">${b.statusText}</span><span class="arrow">${b.status==='writing'?'Что известно →':'Открыть книгу →'}</span>`;
+  return `<article class="poster rise">${SITE.cv(b)}<p class="act">${b.act}</p><h3 class="${b.title?'':'secret'}"><a href="${SITE.href(b)}">${S.esc(b.title||'Занавес закрыт')}</a></h3><div class="meta">${meta}</div></article>`;
+}).join('');
+
+/* ---------- первый экран: «Я» с подтёками рисуется по шрифту, ждём шрифт ---------- */
+document.getElementById('heroSide').dataset.kind='emblem';
+SITE.onPick('hero',v=>document.getElementById('heroSide').dataset.kind = v==='1'?'emblem':'photo');
+document.fonts.load('800 100px "Playfair Display"','Я').finally(()=>{
+  const c=dripCap("Я","Playfair Display",800,{seed:9,count:16,gap:.045,slope:18,max:.1,long:2,longMax:.17});
+  document.getElementById('emblem').innerHTML=c.svg;
+});
+
+SITE.mountPicks(); S.bindBuy(); S.forms(); S.reveal(); S.mountSwitch();
+</script>
+</body>
+</html>

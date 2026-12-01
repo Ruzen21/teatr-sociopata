@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Театр социопата · Алексей Швалев · психологический триллер</title>
+<meta name="description" content="«Театр социопата»: психологический триллер Алексея Швалева, первая книга трилогии. Первая страница, о книге, трилогия в трёх актах.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Commissioner:wght@400;500;600&family=PT+Serif:wght@400&display=swap" rel="stylesheet">
+<script src="shared/books.js"></script>
+<script src="shared/shop.js"></script>
+<script src="shared/drip-cap.js"></script>
+<script src="shared/reading.js"></script>
+<style>
+:root{
+  --black:#0A0A0A; --white:#F7F6F3; --ash:#E9E7E3; --paper:#F3EFE7; --smoke:#8C8A86; --red:#A3241C; --red-on-dark:#E0483C;
+  --serif:"Playfair Display", Georgia, serif; --sans:Commissioner, system-ui, sans-serif; --book:"PT Serif", Georgia, serif;
+  --m:clamp(18px,4vw,64px);
+  --dlg-bg:#0A0A0A; --dlg-ink:#F7F6F3; --dlg-muted:#9A9893; --dlg-soft:#1C1C1B; --dlg-accent:#F7F6F3; --dlg-on-accent:#0A0A0A; --dlg-line:rgba(255,255,255,.14); --dlg-font:Commissioner,system-ui,sans-serif; --dlg-head:"Playfair Display",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font:400 18px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.in-w{max-width:1440px;margin:0 auto}
+.band{position:relative;padding:clamp(80px,10vw,150px) var(--m)}
+.band.light{background:var(--white);color:var(--black)}
+.band.red{background:var(--red);color:var(--white)}
+h2,.h2{font:800 clamp(44px,6vw,96px)/.95 var(--serif);letter-spacing:-.015em}
+.mute{color:var(--smoke)}
+.light .mute{color:#5F5D59}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;font:500 17px/1 var(--sans);background:var(--white);color:var(--black);transition:transform .2s,background .2s,color .2s}
+.btn:hover{background:#fff}.btn:active{transform:scale(.97)}
+.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn.line:hover{background:var(--white);color:var(--black)}
+.light .btn:not(.line){background:var(--black);color:var(--white)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--red-on-dark);outline-offset:3px}
+.arrow{display:inline-flex;gap:10px;align-items:center;font-weight:500;transition:gap .25s}
+.arrow:hover{gap:16px}
+
+/* ---------- Шапка ---------- */
+header{position:absolute;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px var(--m)}
+.word{font:600 19px/1 var(--sans)}
+nav{display:flex;gap:28px;font-size:16px;color:#C9C7C2}
+nav a{transition:color .2s}nav a:hover{color:#fff}
+header .btn{min-height:48px;padding:0 20px;font-size:16px;white-space:nowrap}
+
+/* ---------- Первый экран ---------- */
+.hero{position:relative;min-height:100vh;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,4vw,72px);align-items:center;padding:120px var(--m) 64px;max-width:1568px;margin:0 auto}
+/* Подпись, название и вопрос: отступы от видимых букв (text-box), у названия добавка снизу
+   из-за хвостов «р» и «ц». Так название стоит ровно посередине. */
+.stack{display:flex;flex-direction:column;gap:clamp(22px,2.8vw,40px)}
+.credit{font-size:clamp(18px,1.6vw,22px);line-height:1.3}
+.credit span{display:block}
+.credit .mute{margin-top:2px}
+.hero h1{font:800 clamp(56px,8.4vw,136px)/.95 var(--serif);letter-spacing:-.015em;margin-bottom:.08em}
+.tag{font-size:clamp(19px,1.7vw,23px);line-height:1.35;max-width:26ch}
+.credit,.hero h1,.tag{text-box:trim-both cap alphabetic}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:clamp(30px,3.4vw,48px);align-items:center}
+.hero .acts .mute{font-size:16px}
+.portrait{position:relative;align-self:stretch;min-height:440px;margin:0;background:var(--photo,url(img/foto-12.jpg)) var(--pos,42% 30%)/cover;filter:grayscale(1) contrast(1.1)}
+.portrait figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px;font-size:16px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.seq{opacity:0;transform:translateY(14px);animation:seq .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes seq{to{opacity:1;transform:none}}
+
+/* ---------- Автор ---------- */
+.author{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,110px);align-items:start;margin-top:clamp(40px,5vw,64px)}
+.author .ph{aspect-ratio:4/5;background:url(img/a-c03.jpg) 40% 25%/cover;filter:grayscale(1)}
+.author blockquote{font:600 clamp(24px,2.3vw,34px)/1.3 var(--serif);max-width:28ch}
+.author p{margin-top:26px;max-width:46ch;font-size:19px}
+.nums{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(28px,5vw,80px);margin-top:48px}
+.nums b{display:block;font:800 clamp(52px,5.6vw,84px)/.9 var(--serif);color:var(--red)}
+.nums span{font-size:15px;color:#5F5D59}
+
+/* ---------- О книге: 1.1 ---------- */
+.cover-img{aspect-ratio:386/572;background:url(img/cover.jpg) center/cover;width:100%}
+.b11{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,110px);align-items:start;margin-top:clamp(40px,5vw,72px)}
+.b11 .cover-img{max-width:440px}
+.b11 .lead{font:600 clamp(24px,2.3vw,34px)/1.3 var(--serif);max-width:28ch}
+.b11 ol{list-style:none;margin-top:clamp(28px,3vw,44px);border-top:1px solid #2A2A29}
+.b11 li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:20px 0;border-bottom:1px solid #2A2A29;font-size:19px}
+.b11 li b{font:800 22px/1.2 var(--serif);color:var(--red-on-dark)}
+.facts{display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,56px);margin-top:36px}
+.facts b{display:block;font-weight:500}
+.facts span{color:var(--smoke);font-size:16px}
+.b11 .btns,.b14 .btns{margin-top:40px}
+
+/* ---------- О книге: 1.4 «Материалы дела» ---------- */
+.b14{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,110px);align-items:start;margin-top:clamp(40px,5vw,72px)}
+.b14 .cover-img{max-width:380px}
+.stamp{display:inline-block;margin-bottom:18px;padding:6px 12px;border:2px solid #D9473C;color:var(--red-on-dark);font:700 14px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;transform:rotate(-3deg)}
+.b14 dl{display:grid;grid-template-columns:minmax(120px,200px) 1fr;border-top:1px solid #2A2A29}
+.b14 dt,.b14 dd{padding:16px 0;border-bottom:1px solid #2A2A29}
+.b14 dt{color:var(--smoke);font-size:16px}
+.b14 dd{font-size:19px}
+.b14 .lead{margin-top:32px;font:600 clamp(22px,2vw,30px)/1.35 var(--serif);max-width:34ch}
+
+/* ---------- Первая страница: общий книжный текст ---------- */
+.bk p{font:400 clamp(17px,1.25vw,19px)/1.65 var(--book);hyphens:auto}
+.bk p+p{margin-top:.9em}
+.bk .dc{float:left;color:var(--red);width:auto;margin:6px 14px 2px 0;overflow:visible}
+.bk .chapter{font:600 17px/1.3 var(--sans);color:var(--red)}
+.bk .ch-title{font:800 clamp(30px,2.8vw,42px)/1.05 var(--serif);margin-top:12px}
+.bk .ch-sub{font:600 18px/1.3 var(--serif);margin-top:10px;color:#5F5D59}
+
+/* ---------- 2.1 Разворот с листанием ---------- */
+.spread{--ph:560px;position:relative;display:grid;grid-template-columns:1fr 1fr;max-width:1180px;margin:clamp(40px,5vw,64px) auto 0;perspective:2400px}
+.spread::before{content:"";position:absolute;inset:0;background:var(--paper);box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:80px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(0,0,0,.10) 45%,rgba(0,0,0,.18) 50%,rgba(0,0,0,.10) 55%,transparent);pointer-events:none;z-index:3}
+.page{position:relative;height:var(--ph);background:var(--paper);color:#1A1918;padding:clamp(28px,4vw,60px) clamp(24px,4vw,60px) clamp(24px,3vw,36px);display:flex;flex-direction:column;overflow:hidden}
+.page .run{font:500 14px/1 var(--sans);color:#6B675F;margin-bottom:28px}
+.page .bk{flex:1;display:flex;flex-direction:column}
+.page .num{padding-top:20px;font:500 14px/1 var(--sans);color:#6B675F}
+.page.r .run,.page.r .num{text-align:right}
+/* лист, который переворачивается */
+.leaf{position:absolute;top:0;width:50%;height:var(--ph);transform-style:preserve-3d;z-index:4;transition:transform .9s cubic-bezier(.45,.05,.25,1)}
+.leaf.fwd{left:50%;transform-origin:left center}
+.leaf.back{left:0;transform-origin:right center}
+.leaf .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.leaf .face .page{height:100%}
+.leaf .face.b{transform:rotateY(180deg)}
+.leaf .face::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .9s;background:linear-gradient(90deg,rgba(0,0,0,.22),transparent 40%)}
+.leaf.go .face::after{opacity:1}
+.leaf.fwd.go{transform:rotateY(-180deg)}
+.leaf.back.go{transform:rotateY(180deg)}
+.ctrl{display:flex;justify-content:center;align-items:center;gap:20px;margin-top:28px}
+.ctrl button{min-height:50px;padding:0 22px;box-shadow:inset 0 0 0 1.5px var(--white);font-weight:500;transition:background .2s,color .2s}
+.ctrl button:hover:not([disabled]){background:var(--white);color:var(--black)}
+.ctrl button[disabled]{opacity:.3;cursor:default}
+.ctrl span{color:var(--smoke);font-size:16px;min-width:60px;text-align:center}
+/* последняя страница отрывка: всё по центру */
+.end{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.end .chapter{margin-bottom:10px}
+.end .ch-title{margin-top:0}
+.end ul{list-style:none;margin:22px 0 0;display:grid;gap:8px;font:600 18px/1.35 var(--serif)}
+.end .line{width:56px;height:2px;background:var(--red);margin:26px auto}
+.end .info{font:400 16px/1.5 var(--sans);color:#5F5D59;max-width:30ch}
+.end .info b{display:block;color:#1A1918;font-weight:500;font-size:17px}
+.end .btn{margin-top:22px;background:var(--black);color:var(--white)}
+.end .btn:hover{background:#2A2A29}
+
+/* ---------- 2.4 Страница и голос автора ---------- */
+.b24{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,90px);align-items:start;margin-top:clamp(40px,5vw,64px)}
+.voice{background:#151514;padding:clamp(24px,3vw,40px);position:sticky;top:24px}
+.voice .who{display:flex;gap:16px;align-items:center}
+.voice .ph{width:64px;height:64px;flex:none;background:url(img/a-c03.jpg) 40% 25%/cover;filter:grayscale(1)}
+.voice .who b{display:block;font:700 20px/1.2 var(--serif)}
+.voice .who span{font-size:15px;color:var(--smoke)}
+.play-row{display:flex;align-items:center;gap:16px;margin-top:28px}
+.play{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--red);flex:none;transition:transform .2s}
+.play:active{transform:scale(.94)}
+.play svg{width:22px;height:22px;fill:#fff}
+.seek{flex:1;height:22px;display:flex;align-items:center;cursor:pointer}
+.seek i{display:block;width:100%;height:3px;background:#333;position:relative}
+.seek i b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red-on-dark)}
+.time{font-size:14px;color:var(--smoke);margin-top:8px;display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+.voice .note{margin-top:22px;font-size:15px;color:var(--smoke)}
+.vpage{background:var(--paper);color:#1A1918;padding:clamp(28px,4vw,56px)}
+.vpage .hd{font:600 18px/1.35 var(--serif);color:#5F5D59}
+.vpage .hd:first-child{font:800 clamp(30px,2.8vw,42px)/1.05 var(--serif);color:#1A1918}
+.vpage .hd + p:not(.hd){margin-top:22px}
+.vpage .w{cursor:pointer;transition:color .25s,background .25s;border-radius:2px}
+.vpage.playing .w{color:#A7A196}
+.vpage.playing .w.on{color:#1A1918}
+.vpage .w.now{color:#fff !important;background:var(--red);box-shadow:0 0 0 2px var(--red)}
+
+/* ---------- Трилогия: 3.1 занавес ---------- */
+.films{margin-top:clamp(40px,5vw,56px);display:grid;gap:6px}
+.film{display:grid;grid-template-columns:150px minmax(0,1fr) auto 120px;gap:clamp(16px,3vw,40px);align-items:center;padding:20px 24px;background:#141413;transition:background .3s}
+.film:hover{background:#1B1B1A}
+.film .act{color:var(--smoke);font-size:16px}
+.film h3{font:800 clamp(28px,3.8vw,56px)/1 var(--serif);letter-spacing:-.015em;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.film:hover h3{transform:translateX(8px)}
+.film h3.secret{color:#7E7B74}
+.film .right{display:grid;gap:10px;justify-items:end;text-align:right;font-size:16px}
+.film .right b{font-weight:500;font-size:18px}
+.film .btn{min-height:44px;padding:0 18px;font-size:15px}
+.cv{width:120px;aspect-ratio:386/572;position:relative;overflow:hidden;background:center/cover}
+.cv.curtain{background:
+   linear-gradient(180deg,rgba(0,0,0,.55),transparent 22%,transparent 80%,rgba(0,0,0,.6)),
+   repeating-linear-gradient(90deg,#4E0D09 0,#7A1812 6px,#A3241C 11px,#7A1812 16px,#4E0D09 22px)}
+.cv.curtain::before{content:"";position:absolute;inset:0 0 auto;height:18%;background:radial-gradient(circle at 50% 0,#2A0705 0 60%,transparent 61%) 0 100%/24px 24px repeat-x,#2A0705}
+.cv.curtain span{position:absolute;inset:0;display:grid;place-items:center;font:800 46px/1 var(--serif);color:#F7F6F3;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+.cv.gen{background:#141414;box-shadow:inset 0 0 0 1px #2E2D2B;display:flex;flex-direction:column;justify-content:space-between;padding:10px;font:500 10px/1.2 var(--sans);color:#9A9893}
+.cv.gen b{font:800 15px/1.05 var(--serif);color:#fff}
+
+/* ---------- Мораль ---------- */
+.moral{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,110px);align-items:start}
+.moral blockquote{font:600 clamp(24px,2.3vw,34px)/1.32 var(--serif);max-width:30ch}
+.moral p{margin-top:24px;max-width:44ch;color:#F2D6D3}
+
+/* ---------- Заявка ---------- */
+.notify{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,110px);align-items:end}
+.notify p{margin-top:20px;max-width:40ch;color:#55534F}
+.join{display:flex}
+.join input{flex:1;min-width:0;min-height:58px;border:0;background:#fff;box-shadow:inset 0 0 0 1.5px var(--black);padding:0 18px;font:400 18px var(--sans);color:var(--black)}
+.join .btn{min-height:58px}
+.form-done{font-size:22px}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:34px var(--m) 96px;color:var(--smoke);font-size:15px}
+
+/* ---------- Выбор варианта блока (только для показа клиенту) ---------- */
+.pick{position:absolute;top:16px;right:16px;z-index:6;display:flex;align-items:center;gap:6px;padding:6px;background:#fff;color:#111;font:500 14px/1 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.pick span{padding:0 6px 0 4px;color:#666}
+.pick button{background:#eee;color:#111;padding:9px 12px}
+.pick button[aria-pressed="true"]{background:#111;color:#fff}
+[data-v][hidden]{display:none !important}
+.hero>.pick{top:auto;bottom:16px}
+.vpage .w.now:has(.dc){background:none;box-shadow:none}
+
+@media (max-width:980px){
+  nav{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto;padding-top:110px}
+  .portrait{min-height:0;aspect-ratio:4/3;order:-1}
+  .author,.b11,.b14,.b24,.moral,.notify{grid-template-columns:1fr}
+  .b11 .cover-img,.b14 .cover-img{max-width:320px}
+  .voice{position:static}
+  .spread{grid-template-columns:1fr;perspective:none}
+  .spread::after{display:none}
+  .page{height:auto}
+  .page.r{border-top:1px solid #DCD6CB}
+  .leaf{display:none}
+  .film{grid-template-columns:minmax(0,1fr) 84px;grid-template-areas:"act cv" "t cv" "r cv";padding:18px}
+  .film .act{grid-area:act}.film h3{grid-area:t}.film .right{grid-area:r;justify-items:start;text-align:left}
+  .cv{grid-area:cv;width:84px}
+  .cv.curtain span{font-size:34px}
+  .pick{position:static;margin:-40px 0 28px;width:max-content;max-width:100%;flex-wrap:wrap}
+}
+@media (max-width:520px){
+  .nums{grid-template-columns:repeat(3,1fr);gap:16px}
+  .join{flex-direction:column;gap:8px}
+  header .btn{padding:0 14px;min-height:44px;font-size:15px}
+  .b14 dl{grid-template-columns:1fr} .b14 dt{padding-bottom:0;border-bottom:0}
+  .ctrl{gap:10px}.ctrl button{padding:0 14px;font-size:16px}.ctrl span{min-width:40px}
+}
+@media (prefers-reduced-motion:reduce){.seq{animation:none;opacity:1;transform:none}.film:hover h3{transform:none}.leaf{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="word" href="#">Алексей Швалев</a>
+  <nav aria-label="Разделы"><a href="#author">Автор</a><a href="#book">Книга</a><a href="#excerpt">Первая страница</a><a href="#trilogy">Трилогия</a></nav>
+  <a class="btn line" id="headBtn" href="#notify">Узнать о выходе</a>
+</header>
+
+<main>
+  <section class="hero" aria-label="Театр социопата" data-pick="photo" data-pick-label="Фото" data-pick-options="12:12,14:14">
+    <div>
+      <div class="stack">
+        <p class="credit"><span class="seq" style="animation-delay:.15s">Алексей Швалев</span><span class="mute seq" style="animation-delay:.55s">представляет психологический триллер</span></p>
+        <h1 class="seq" style="animation-delay:1s">Театр социопата</h1>
+        <p class="tag seq" style="animation-delay:1.4s">Кто управляет сюжетом твоей жизни?</p>
+      </div>
+      <div class="acts seq" style="animation-delay:1.7s" id="heroActs"></div>
+    </div>
+    <figure class="portrait seq" style="animation-delay:.3s" role="img" aria-label="Алексей Швалев"><figcaption>Автор и главный герой книги</figcaption></figure>
+  </section>
+
+  <section class="band light" id="author">
+    <div class="in-w">
+      <h2 class="rise">Автор и главный герой</h2>
+      <div class="author">
+        <div class="ph rise" role="img" aria-label="Алексей Швалев у моря"></div>
+        <div class="rise">
+          <blockquote>«Сегодня мне уже за пятьдесят. За спиной полвека чужих, навязанных правил, которые я ломал с хрустом».</blockquote>
+          <p>Алексей Швалев больше пятнадцати лет среди людей, которые ищут себя. Материал для книги собирал всю жизнь, писал её два года. «Театр социопата» открывает трилогию.</p>
+          <div class="nums"><div><b>50+</b><span>лет жизни в книге</span></div><div><b>15</b><span>лет в поиске</span></div><div><b>2</b><span>года писал</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="book" data-pick="book" data-pick-label="Блок" data-pick-options="1.1:О книге,1.4:Материалы дела">
+    <div class="in-w" data-v="1.1">
+      <h2 class="rise">О книге</h2>
+      <div class="b11">
+        <div class="cover-img rise" role="img" aria-label="Обложка книги «Театр социопата»"></div>
+        <div class="rise">
+          <p class="lead">Жёсткая инструкция по выживанию в обществе, замаскированная под личную исповедь. Автор срывает маски с людей, которые сыграли свои роли в его жизни.</p>
+          <ol>
+            <li><b>01</b>Как перестать жить по чужой указке и вернуть себе себя</li>
+            <li><b>02</b>Кто на самом деле играет против вас</li>
+            <li><b>03</b>В конце каждой главы мораль, от которой нельзя сбежать</li>
+          </ol>
+          <div class="facts"><div><b>Трилогия</b><span>книга первая</span></div><div><b>Форматы</b><span>бумажная и аудио</span></div><div><b>Сейчас</b><span class="js-status"></span></div></div>
+          <div class="btns js-book-acts"></div>
+        </div>
+      </div>
+    </div>
+    <div class="in-w" data-v="1.4" hidden>
+      <h2 class="rise">Материалы дела</h2>
+      <div class="b14">
+        <div class="cover-img rise" role="img" aria-label="Обложка книги «Театр социопата»"></div>
+        <div class="rise">
+          <span class="stamp">Дело № 1</span>
+          <dl>
+            <dt>Название</dt><dd>Театр социопата</dd>
+            <dt>Жанр</dt><dd>Психологический триллер, исповедь</dd>
+            <dt>Часть</dt><dd>Первая книга трилогии</dd>
+            <dt>Форматы</dt><dd>Бумажная книга и аудиокнига</dd>
+            <dt>В каждой главе</dt><dd>Мораль, от которой нельзя сбежать</dd>
+            <dt>Статус</dt><dd class="js-status"></dd>
+          </dl>
+          <p class="lead">Автор срывает маски с людей, которые сыграли свои роли в его жизни, и показывает, кто на самом деле играет против вас.</p>
+          <div class="btns js-book-acts"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="excerpt" style="background:#111110" data-pick="excerpt" data-pick-label="Блок" data-pick-options="2.1:Разворот,2.4:С голосом автора">
+    <div class="in-w" data-v="2.1">
+      <h2 class="rise">Первая страница</h2>
+      <div class="spread rise" id="spread"><div class="page l" id="pl"></div><div class="page r" id="pr"></div></div>
+      <div class="ctrl"><button type="button" id="prev">Назад</button><span id="pg">1 / 2</span><button type="button" id="next">Перелистнуть</button></div>
+    </div>
+    <div class="in-w" data-v="2.4" hidden>
+      <h2 class="rise">Первая страница</h2>
+      <div class="b24">
+        <div class="voice rise">
+          <div class="who"><div class="ph" role="img" aria-label="Алексей Швалев"></div><div><b>Читает автор</b><span>Алексей Швалев</span></div></div>
+          <div class="play-row">
+            <button class="play" type="button" id="play" aria-label="Слушать"><svg viewBox="0 0 24 24" id="ico"><path d="M7 4.5v15l13-7.5z"/></svg></button>
+            <div class="seek" id="seek" role="slider" tabindex="0" aria-label="Перемотка" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i><b id="bar"></b></i></div>
+          </div>
+          <div class="time"><span id="tNow">0:00</span><span id="tAll">1:02</span></div>
+          <p class="note">Слово, которое читает автор, подсвечивается. Нажмите на любое слово, чтобы послушать с этого места.</p>
+          <audio id="voice" src="audio/pervaya-stranica.mp3" preload="metadata"></audio>
+        </div>
+        <div class="vpage bk rise" id="vpage"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="trilogy">
+    <div class="in-w">
+      <h2 class="rise">Трилогия в трёх актах</h2>
+      <div class="films" id="films"></div>
+    </div>
+  </section>
+
+  <section class="band red" id="moral">
+    <div class="in-w moral">
+      <h2 class="rise">Мораль</h2>
+      <div class="rise">
+        <blockquote>«Когда мир пытается убедить тебя, что твой удел — терпеть и работать на износ, твоя злость — это не порок. Это твой единственный иммунитет».</blockquote>
+        <p>Такой вывод стоит в конце каждой главы. Без воды, только суть, от которой нельзя сбежать.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band light" id="notify">
+    <div class="in-w notify">
+      <div class="rise"><h2 id="ctaTitle">Узнайте о выходе первым</h2><p id="ctaText">Оставьте телефон или Telegram. Автор напишет, когда книга появится в продаже и когда выйдет аудиоверсия.</p></div>
+      <form class="join rise" data-notify><input type="text" required placeholder="Телефон или Telegram" aria-label="Телефон или Telegram"><button class="btn" type="submit">Сообщить мне</button></form>
+    </div>
+  </section>
+</main>
+<footer><span>Театр социопата · Алексей Швалев</span><span>Психологический триллер в трёх актах</span></footer>
+
+<script>
+const S=SHOP, books=S.books(), first=books[0], out=S.canBuy(first);
+
+/* ---------- кнопки по состоянию книги ---------- */
+document.getElementById('heroActs').innerHTML = out
+  ? `<a class="btn" href="#" data-buy="${first.id}">Купить книгу</a><a class="btn line" href="#excerpt">Читать первую страницу</a><span class="mute">${S.from(first)}</span>`
+  : `<a class="btn" href="#excerpt">Читать первую страницу</a><a class="btn line" href="#notify">Узнать о выходе</a>`;
+document.querySelectorAll('.js-status').forEach(el=>el.textContent=first.statusText.toLowerCase().replace(/^./,c=>el.tagName==='DD'?c.toUpperCase():c));
+document.querySelectorAll('.js-book-acts').forEach(el=>el.innerHTML = out
+  ? `<a class="btn" href="#" data-buy="${first.id}">Купить книгу</a><a class="btn line" href="#excerpt">Читать первую страницу</a>`
+  : `<a class="btn" href="#excerpt">Читать первую страницу</a><a class="btn line" href="#notify">Узнать о выходе</a>`);
+if(out){
+  const h=document.getElementById('headBtn'); h.textContent='Купить'; h.dataset.buy=first.id; h.href='#';
+  document.getElementById('ctaTitle').textContent='Узнайте о новых книгах первым';
+  document.getElementById('ctaText').textContent='Оставьте телефон или Telegram. Автор напишет, когда выйдет следующий акт.';
+}
+
+/* ---------- трилогия: у книг без обложки занавес с номером акта ---------- */
+const ROMAN=['I','II','III'];
+const cv=b=> b.cover ? `<div class="cv" style="background-image:url('img/${b.cover}')" role="img" aria-label="Обложка книги «${S.esc(S.name(b))}»"></div>`
+  : b.status==='writing' ? `<div class="cv curtain" role="img" aria-label="${S.esc(b.act)}: занавес закрыт"><span>${ROMAN[b.num-1]}</span></div>`
+  : `<div class="cv gen" role="img" aria-label="Обложка: ${S.esc(S.name(b))}"><span>Алексей Швалев</span><b>${S.esc(S.name(b))}</b><span>${S.esc(b.genre)}</span></div>`;
+document.getElementById('films').innerHTML=books.map(b=>{
+  let right;
+  if(S.canBuy(b)) right=`<b>${S.from(b)}</b><a class="btn" href="#" data-buy="${b.id}">${b.status==='preorder'?'Предзаказ':'Купить'}</a>`;
+  else if(b.status==='print') right=`<span>${b.statusText}</span><a class="arrow" href="#notify">Узнать о выходе →</a>`;
+  else right=`<span class="mute">${b.statusText}</span><a class="arrow" href="#notify">Узнать первым →</a>`;
+  return `<article class="film rise"><span class="act">${b.act}</span><h3 class="${b.title?'':'secret'}">${S.esc(b.title||'Занавес закрыт')}</h3><div class="right">${right}</div>${cv(b)}</article>`;
+}).join('');
+
+/* ---------- выбор варианта блока и фото (только для показа клиенту) ---------- */
+const PICK_KEY='ts-pick';
+const picks=(()=>{ try{ return JSON.parse(localStorage.getItem(PICK_KEY))||{}; }catch(e){ return {}; } })();
+new URLSearchParams(location.search).forEach((v,k)=>{ if(k.startsWith('v-')) picks[k.slice(2)]=v; });
+const PHOTOS={'12':['url(img/foto-12.jpg)','42% 30%'],'14':['url(img/foto-14.jpg)','50% 32%']};
+function applyPick(sec,val){
+  const name=sec.dataset.pick;
+  if(name==='photo'){ const p=PHOTOS[val]; const f=sec.querySelector('.portrait'); f.style.setProperty('--photo',p[0]); f.style.setProperty('--pos',p[1]); }
+  else sec.querySelectorAll(':scope > [data-v]').forEach(el=>el.hidden=el.dataset.v!==val);
+  sec.querySelectorAll('.pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.val===val));
+  picks[name]=val; try{ localStorage.setItem(PICK_KEY,JSON.stringify(picks)); }catch(e){}
+  if(name==='excerpt') requestAnimationFrame(fitPages);
+}
+document.querySelectorAll('[data-pick]').forEach(sec=>{
+  const opts=sec.dataset.pickOptions.split(',').map(s=>s.split(':'));
+  const box=document.createElement('div'); box.className='pick';
+  box.innerHTML=`<span>${sec.dataset.pickLabel}:</span>`+opts.map(([v,l])=>`<button type="button" data-val="${v}">${v===l?v:v+' '+l}</button>`).join('');
+  box.addEventListener('click',e=>{ const b=e.target.closest('button'); if(b) applyPick(sec,b.dataset.val); });
+  sec.prepend(box);
+  applyPick(sec, opts.some(o=>o[0]===picks[sec.dataset.pick]) ? picks[sec.dataset.pick] : opts[0][0]);
+});
+
+/* ---------- 2.1 разворот: 4 страницы, листание с анимацией ---------- */
+const P=[
+  "не знаю, чего я хочу. Но я знаю абсолютно точно, чего я не хочу: я не хочу, чтобы мне указывали, чего мне хотеть.",
+  "В отличие от миллионов людей, убаюканных спасительной амнезией раннего детства, я помню свою жизнь с первого мгновения. Этот холодный, ослепляющий свет больничной лампы, чужие, пахнущие спиртом руки и мой первый крик. Он не был плачем беспомощности. Это был яростный, чистокровный протест против того, что меня вытолкнули в этот мир без моего согласия. Меня не спросили. И это стало началом моей войны со Вселенной.",
+  "Сегодня мне уже за пятьдесят. За спиной полвека чужих, навязанных правил, которые я ломал с хрустом, и глубокие шрамы, которые оставляла на мне жизнь, когда ломала меня. И сейчас, запершись в этой комнате, я решился поделиться с вами своими размышлениями.",
+  "Перед вами не мемуары умудрённого опытом старика, жаждущего сострадания или аплодисментов. Это честная карта моих катастроф. В ней я делюсь точными наблюдениями о том, как меня формировала жёсткая среда и как мой выбор идти против всех помогал мне взлетать, а чаще безжалостно сбивал с ног на пыльную обочину.",
+  "Если вы держите в руках эту книгу, знайте: вы добровольно ступили на опасную территорию. На этих страницах нет спасительных иллюзий. Но вы получите огромный, тяжёлый, золотой кусок настоящего живого опыта. Он выплавлен в огне моих личных кризисов и поражений.",
+  "Если, конечно, у вас хватит смелости дочитать книгу до конца."
+];
+let CAP='';
+const para=(t,withCap)=>`<p>${withCap?CAP:''}${t}</p>`;
+const endAct = out
+  ? `<a class="btn" href="#" data-buy="${first.id}">Купить книгу</a>`
+  : `<a class="btn" href="#notify">Узнать о выходе</a>`;
+const PAGES=()=>[
+  {run:'Театр социопата',num:7,html:`<p class="chapter">Предисловие</p><p class="ch-title">Чего стоит быть собой</p><p class="ch-sub">I. Взгляд без розовых очков</p><div style="height:26px"></div>${para(P[0],true)}${para(P[1])}`},
+  {run:'Предисловие',num:8,html:para(P[2])+para(P[3])},
+  {run:'Театр социопата',num:9,html:para(P[4])+para(P[5])},
+  {run:'Предисловие',num:10,html:`<div class="end">
+      <p class="chapter">Конец отрывка</p>
+      <p class="ch-title">Дальше в книге</p>
+      <ul><li>II. Свет в тёмном переулке</li><li>III. Моя личная война с системой</li><li>Мораль, от которой нельзя сбежать</li></ul>
+      <div class="line"></div>
+      <p class="info"><b>${S.esc(first.statusText)}</b>Бумажная книга, следом аудиокнига. ${out?'':'Узнайте первым, когда книга выйдет.'}</p>
+      ${endAct}
+    </div>`}
+];
+let pages=[], cur=0, busy=false;
+const pl=document.getElementById('pl'), pr=document.getElementById('pr'), spread=document.getElementById('spread');
+const fill=(el,p,side)=>{ el.innerHTML=`<div class="run">${p.run}</div><div class="bk">${p.html}</div><div class="num">${p.num}</div>`; el.className='page '+side; S.bindBuy(el); };
+const pageEl=(p,side)=>{ const d=document.createElement('div'); fill(d,p,side); return d; };
+function render(){ fill(pl,pages[cur*2],'l'); fill(pr,pages[cur*2+1],'r'); const pg=document.getElementById('pg'); pg.textContent=`${cur+1} / 2`; document.getElementById('prev').disabled=cur===0; document.getElementById('next').disabled=cur===1; }
+/* все страницы одной высоты: меряем самую высокую при текущей ширине */
+function fitPages(){
+  if(!pages.length||!spread.offsetWidth) return;
+  const w=pl.getBoundingClientRect().width||spread.offsetWidth/2;
+  const probe=document.createElement('div'); probe.style.cssText=`position:absolute;visibility:hidden;left:-9999px;top:0;width:${w}px`; spread.appendChild(probe);
+  let max=0; pages.forEach((p,i)=>{ const el=pageEl(p,i%2?'r':'l'); el.style.height='auto'; probe.appendChild(el); max=Math.max(max,el.offsetHeight); });
+  probe.remove();
+  spread.style.setProperty('--ph',Math.ceil(max)+'px');
+  spread.style.setProperty('--ph1',Math.ceil(max)+'px');
+}
+function flip(dir){
+  if(busy) return; const to=cur+dir; if(to<0||to>1) return;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, narrow=matchMedia('(max-width:980px)').matches;
+  if(reduce||narrow){ cur=to; render(); if(narrow) spread.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}); return; }
+  busy=true;
+  const leaf=document.createElement('div'); leaf.className='leaf '+(dir>0?'fwd':'back');
+  const front=dir>0?pages[cur*2+1]:pages[cur*2], backP=dir>0?pages[to*2]:pages[to*2+1];
+  const fa=document.createElement('div'); fa.className='face a'; fa.appendChild(pageEl(front,dir>0?'r':'l'));
+  const fb=document.createElement('div'); fb.className='face b'; fb.appendChild(pageEl(backP,dir>0?'l':'r'));
+  leaf.append(fa,fb); spread.appendChild(leaf);
+  if(dir>0) fill(pr,pages[to*2+1],'r'); else fill(pl,pages[to*2],'l');
+  void leaf.offsetWidth;            // браузер запоминает начальное положение листа
+  leaf.classList.add('go');
+  let done=false;
+  const finish=()=>{ if(done) return; done=true; cur=to; render(); leaf.remove(); busy=false; };
+  leaf.addEventListener('transitionend',e=>{ if(e.target===leaf) finish(); });
+  setTimeout(finish,1400);   // запасной выход, если анимация не дошла до конца
+}
+document.getElementById('next').onclick=()=>flip(1);
+document.getElementById('prev').onclick=()=>flip(-1);
+
+/* ---------- 2.4 голос автора: подсветка слова по времени записи ---------- */
+let VCAP='';
+function buildVoice(){
+  const box=document.getElementById('vpage'); let firstP=true;
+  box.innerHTML=READING.map(b=>{
+    const words=b.w.map(([w,s],i)=>{
+      if(b.k==='p'&&firstP&&i===0){ firstP=false; return `<span class="w" data-t="${s}">${VCAP}</span>`; }
+      return `<span class="w" data-t="${s}">${w}</span>`;
+    }).join(' ');
+    return `<p${b.k==='h'?' class="hd"':''}>${words}</p>`;
+  }).join('');
+  const W=[...box.querySelectorAll('.w')], T=W.map(w=>+w.dataset.t);
+  const audio=document.getElementById('voice'), play=document.getElementById('play'), ico=document.getElementById('ico'), bar=document.getElementById('bar'), seek=document.getElementById('seek');
+  const fmt=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  let cur=-1;
+  const paint=()=>{
+    const t=audio.currentTime, d=audio.duration||62.5;
+    bar.style.width=(t/d*100)+'%'; seek.setAttribute('aria-valuenow',Math.round(t/d*100));
+    document.getElementById('tNow').textContent=fmt(t);
+    let i=-1; for(let k=0;k<T.length;k++){ if(T[k]<=t+0.05) i=k; else break; }
+    if(i!==cur){ cur=i; W.forEach((w,k)=>{ w.classList.toggle('on',k<i); w.classList.toggle('now',k===i); }); }
+  };
+  const icon=p=>ico.innerHTML=p?'<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>':'<path d="M7 4.5v15l13-7.5z"/>';
+  play.onclick=()=>{ if(audio.paused){ audio.play(); } else audio.pause(); };
+  audio.addEventListener('play',()=>{ icon(true); box.classList.add('playing'); play.setAttribute('aria-label','Пауза'); });
+  audio.addEventListener('pause',()=>{ icon(false); play.setAttribute('aria-label','Слушать'); });
+  audio.addEventListener('timeupdate',paint);
+  audio.addEventListener('loadedmetadata',()=>document.getElementById('tAll').textContent=fmt(audio.duration));
+  audio.addEventListener('ended',()=>{ setTimeout(()=>{ audio.currentTime=0; box.classList.remove('playing'); W.forEach(w=>w.className='w'); cur=-1; paint(); },1200); });
+  box.addEventListener('click',e=>{ const w=e.target.closest('.w'); if(!w) return; audio.currentTime=Math.max(0,+w.dataset.t-0.05); box.classList.add('playing'); if(audio.paused) audio.play(); else paint(); });
+  const seekTo=x=>{ const r=seek.getBoundingClientRect(); audio.currentTime=Math.min(1,Math.max(0,(x-r.left)/r.width))*(audio.duration||62.5); box.classList.add('playing'); paint(); };
+  seek.addEventListener('click',e=>seekTo(e.clientX));
+  seek.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'){audio.currentTime+=5;paint()} if(e.key==='ArrowLeft'){audio.currentTime=Math.max(0,audio.currentTime-5);paint()} });
+}
+
+/* ---------- запуск: буквица рисуется по шрифту, поэтому ждём шрифты ---------- */
+Promise.all([
+  document.fonts.load('800 100px "Playfair Display"','Я'),
+  document.fonts.load('600 18px "Playfair Display"','Я'),
+  document.fonts.load('400 18px "PT Serif"','я')
+]).finally(()=>{
+  const c=dripCap("Я","Playfair Display",800,{seed:9,count:16,gap:.045,slope:18,max:.1,long:2,longMax:.17});
+  CAP=c.svg.replace('class="dc"',`class="dc" style="height:${(c.ratio*5.1).toFixed(2)}em"`);
+  VCAP=c.svg.replace('class="dc"',`class="dc" style="height:${(c.ratio*5.1).toFixed(2)}em"`);
+  pages=PAGES(); render(); fitPages(); buildVoice();
+  let rt; addEventListener('resize',()=>{ clearTimeout(rt); rt=setTimeout(fitPages,150); });
+});
+
+S.bindBuy(); S.forms(); S.reveal(); S.mountSwitch();
+</script>
+</body>
+</html>
