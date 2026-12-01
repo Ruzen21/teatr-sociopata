@@ -14,6 +14,7 @@
 <script src="shared/drip-cap.js"></script>
 <script src="shared/reading.js"></script>
 <style>
+/* Блоки с заданными пропорциями (фото) получают ширину явно: старые iPhone иначе сжимают их до ширины подписи */
 :root{
   --black:#0A0A0A; --white:#F7F6F3; --ash:#E9E7E3; --paper:#F3EFE7; --smoke:#8C8A86; --red:#A3241C; --red-on-dark:#E0483C;
   --serif:"Playfair Display", Georgia, serif; --sans:Commissioner, system-ui, sans-serif; --book:"PT Serif", Georgia, serif;
@@ -62,14 +63,14 @@ header .btn{min-height:48px;padding:0 20px;font-size:16px;white-space:nowrap}
 .credit,.hero h1,.tag{text-box:trim-both cap alphabetic}
 .hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:clamp(30px,3.4vw,48px);align-items:center}
 .hero .acts .mute{font-size:16px}
-.portrait{position:relative;align-self:stretch;min-height:440px;margin:0;background:var(--photo,url(img/foto-12.jpg)) var(--pos,42% 30%)/cover;filter:grayscale(1) contrast(1.1)}
+.portrait{position:relative;align-self:stretch;width:100%;justify-self:stretch;min-height:440px;margin:0;background:var(--photo,url(img/foto-12.jpg)) var(--pos,42% 30%)/cover;filter:grayscale(1) contrast(1.1)}
 .portrait figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px;font-size:16px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75))}
 .seq{opacity:0;transform:translateY(14px);animation:seq .9s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes seq{to{opacity:1;transform:none}}
 
 /* ---------- Автор ---------- */
 .author{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,110px);align-items:start;margin-top:clamp(40px,5vw,64px)}
-.author .ph{aspect-ratio:4/5;background:url(img/a-c03.jpg) 40% 25%/cover;filter:grayscale(1)}
+.author .ph{width:100%;justify-self:stretch;aspect-ratio:4/5;background:url(img/a-c03.jpg) 40% 25%/cover;filter:grayscale(1)}
 .author blockquote{font:600 clamp(24px,2.3vw,34px)/1.3 var(--serif);max-width:28ch}
 .author p{margin-top:26px;max-width:46ch;font-size:19px}
 .nums{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(28px,5vw,80px);margin-top:48px}
